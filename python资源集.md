@@ -1,8 +1,8 @@
 #### 下载
-you-get   给网址就下视频啊,神器
+you-get     给网址就下视频啊,神器
 subliminal  Library and command line tool to search and download subtitles.
 coursera    Script for downloading Coursera.org videos and naming them
-
+wget        递归的方式下载抓取所有页面，避免cookie追踪
 
 #### 爬虫相关
 yagmail   发送邮件
@@ -19,6 +19,12 @@ Hug       简化 Python API 的开发过程，仅限于 Python3 ，提供创建 
 Bokeh     提供数据可视化的 Python 库，其中最流行的就是 matplotlib 和 seaborn。做交互可视化，且面向现代的网页浏览展示。
 pyrasite-shell   除bug神器,通常的情景是：服务器不响应了->日志信息不够->找出服务器pid->用pyrasite-shell连上去->打印stack/打印变量/干掉卡住的线程->Profit!
 psutil    用来获取操作系统监控以及进程管理的(不使用psutil的话，只能直接去/proc目录下读取想用的文件进行计算，或者执行iostat、vmstat、df等linux命令获取命令输出)   
+Graphlab 解决数据太大memory不够的各种问题，可视化
+hosts    
+sh
+fuzzywuzzy   字符串模糊匹配的库
+progressbar  
+uuid       
 
 #### 其他
 selenium    模拟登陆，模拟点击，模拟翻页，提取数据更轻松。运行慢，得开多线程
