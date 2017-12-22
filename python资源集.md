@@ -3,6 +3,7 @@
 subliminal  Library and command line tool to search and download subtitles.
 coursera    Script for downloading Coursera.org videos and naming them
 wget        递归的方式下载抓取所有页面，避免cookie追踪
+Gooey      命令转GUI
 
 #### 爬虫相关
 yagmail   发送邮件
@@ -13,6 +14,7 @@ xhtml2pdf  HTML/CSS to PDF converter.
 Tenacity  重试库（装饰器装饰捕获代码异常。这种方式可以让代码变得更加简洁）
 Arrow     时间，替换 Python 2 和 3 的 datetime 类型
 Blaze     提供了一个统一的接口，让用户无需学习所有数据库技术。
+Scrapy    屏幕抓取及 web 爬虫框架
 
 #### 专业库
 Hug       简化 Python API 的开发过程，仅限于 Python3 ，提供创建 HTTP REST API 的最简单的方式
