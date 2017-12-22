@@ -1,6 +1,6 @@
 #### 下载
 > you-get     给网址就下视频啊,神器
-> subliminal  Library and command line tool to search and download subtitles.
+subliminal  Library and command line tool to search and download subtitles.
 coursera    Script for downloading Coursera.org videos and naming them
 wget        递归的方式下载抓取所有页面，避免cookie追踪
 
