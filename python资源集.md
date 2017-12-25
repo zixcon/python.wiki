@@ -27,7 +27,7 @@ sh
 fuzzywuzzy   字符串模糊匹配的库
 progressbar  
 uuid  
-asyncio   异步（python3未来）     
+asyncio   异步（http://python.jobbole.com/87310/）     
 
 #### 其他
 selenium    模拟登陆，模拟点击，模拟翻页，提取数据更轻松。运行慢，得开多线程
