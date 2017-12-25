@@ -4,11 +4,11 @@
 scrapy startproject ch1
 2. genspider
 $ scrapy genspider -l
-Available templates:
-  basic
-  crawl
-  csvfeed
-  xmlfeed
+    Available templates:
+      basic
+      crawl
+      csvfeed
+      xmlfeed
 
     $ scrapy genspider example example.com
     Created spider 'example' using template 'basic'
@@ -17,8 +17,8 @@ Available templates:
     Created spider 'scrapyorg' using template 'crawl'
 
 3. scrapy crawl quotes
-scrapy crawl quotes -o quotes.json
-scrapy crawl quotes -o quotes.jl
+    scrapy crawl quotes -o quotes.json
+    scrapy crawl quotes -o quotes.jl
 
 4. runspider
-scrapy runspider myspider.py
+    scrapy runspider myspider.py
