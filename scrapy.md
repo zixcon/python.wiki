@@ -10,11 +10,11 @@ Available templates:
   csvfeed
   xmlfeed
 
-$ scrapy genspider example example.com
-Created spider 'example' using template 'basic'
+    $ scrapy genspider example example.com
+    Created spider 'example' using template 'basic'
 
-$ scrapy genspider -t crawl scrapyorg scrapy.org
-Created spider 'scrapyorg' using template 'crawl'
+    $ scrapy genspider -t crawl scrapyorg scrapy.org
+    Created spider 'scrapyorg' using template 'crawl'
 
 3. scrapy crawl quotes
 scrapy crawl quotes -o quotes.json
