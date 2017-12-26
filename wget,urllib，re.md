@@ -19,3 +19,7 @@ with open("去库存-urllib.pdf", "wb") as code:
 
 
 #### wget
+
+
+#### re
+https://docs.python.org/3.6/library/re.html
