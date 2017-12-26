@@ -1,3 +1,4 @@
+#### urllib
 ###### 3.x与2.x相比，它整合了urllib，urllib2,urllib3等一系列的模块
 ###### http://blog.csdn.net/drdairen/article/details/51149498
 所以要实现下载如下：
@@ -15,3 +16,6 @@ req = urllib.request.Request(url=url, headers=headers)
 data = urllib.request.urlopen(req)
 with open("去库存-urllib.pdf", "wb") as code:
     code.write(data.read())
+
+
+#### wget
