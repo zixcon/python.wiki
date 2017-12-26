@@ -22,4 +22,6 @@ with open("去库存-urllib.pdf", "wb") as code:
 
 
 #### re
-https://docs.python.org/3.6/library/re.html
+###### https://docs.python.org/3.6/library/re.html
+> reg = re.compile(r'<h1 class="dp-b"><a href=".*?" target="_blank">(.*?)</a>') # r表示防止转义
+    item = re.findall(reg, html)
