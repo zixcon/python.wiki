@@ -22,3 +22,7 @@ $ scrapy genspider -l
 
 4. runspider
     scrapy runspider myspider.py
+
+
+###### 使用参照：
+http://www.pythonsite.com/?p=235
