@@ -56,3 +56,15 @@ element element     div p               选择div标签内部的所有p元素
 [attribute]         [target]            选择带有targe属性的所有元素
 [arrtibute=value]   [target=_blank]     选择target=”_blank”的所有元素
 选择器的使用例子
+
+#### 定时爬取
+http://blog.csdn.net/qq_33042187/article/details/79023099
+import time
+import os
+while True:
+    print('the first spider')
+    os.system("scrapy crawl human -o human.json")
+    print('the second spider')
+    os.system("scrapy crawl nbgov -o nbgov.json")
+    time.sleep(86400)# 24hours
+
